@@ -45,7 +45,7 @@ const sliderProjects  = [
       { name: "VoiceAssistant", color: "pink-text-gradient" },
     ],
     image: scalp_pic,
-    source_code_link: "https://github.com/YasirAzam6/AI-Doctor-with-Vision-Voice-capabilities",
+    source_code_link: "https://github.com/RimshaFayyaz13/AI_Derma_Care",
   },
 ];
 
